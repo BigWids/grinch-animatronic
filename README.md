@@ -69,6 +69,8 @@ flowchart LR
 - [x] Song rotation that survives power-off
 - [x] Trombone and leg motion synced to each song
 - [x] Auto power-off at the end of each song
+<img width="768" height="1024" alt="IMG_7160" src="https://github.com/user-attachments/assets/cb7d4bb3-02c5-4c33-a5fa-e6cd33a7b594" />
+
 
 
 
