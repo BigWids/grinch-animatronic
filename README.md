@@ -4,6 +4,13 @@ A store-bought animatronic Grinch that plays the trombone, rebuilt with a new mi
 
 ![The Grinch](grinch-front.jpg)
 
+<img width="1200" height="1600" alt="grinch-back" src="https://github.com/user-attachments/assets/cff094a2-6706-4e2a-be1f-de0500403690" />
+
+
+
+https://github.com/user-attachments/assets/e4b442f6-08c1-4d37-bf42-54dadb94f3d0
+
+
 
 
 <!-- Video: drag the .mp4 into this README in GitHub's web editor and it will embed here -->
