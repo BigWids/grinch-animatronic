@@ -2,7 +2,9 @@
 
 A store-bought animatronic Grinch that plays the trombone, rebuilt with a new microcontroller brain. It now plays a rotation of 16 ska Christmas clips, with the trombone and legs moving to the music, and it still looks and works like it came from the factory.
 
-![The Grinch](images/grinch-front.jpg)
+![The Grinch](grinch-front.jpg)
+
+
 
 <!-- Video: drag the .mp4 into this README in GitHub's web editor and it will embed here -->
 
