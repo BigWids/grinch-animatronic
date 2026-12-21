@@ -57,18 +57,20 @@ flowchart LR
 
 **Second motor driver.** The leg channel on the first DRV8833 failed, so I added a second DRV8833 dedicated to the legs. That also spreads the motor load across two chips.
 
-**Status:** v2 board installed inside the Grinch. Next up is the firmware.
+**Firmware.** The controller remembers its place in the rotation across power cycles, runs per-song motion timing for the trombone and legs, and cuts its own power when each song ends.
 
-## Roadmap
+**Status:** Complete. It's back together, looks factory, and plays all 16 songs.
+
+## What's done
 
 - [x] Original electronics removed; motors, speaker, button and battery holder kept
 - [x] Power-on with the foot button through a Pololu switch
 - [x] v2 board built and installed
-- [ ] Firmware: song rotation stored across power cycles
-- [ ] Firmware: per-song motion timing for trombone and legs
-- [ ] Auto power-off at the end of each song
-- [ ] Wiring diagram with pin assignments
-- [ ] Demo video
+- [x] Song rotation that survives power-off
+- [x] Trombone and leg motion synced to each song
+- [x] Auto power-off at the end of each song
+
+
 
 ## Notes
 
